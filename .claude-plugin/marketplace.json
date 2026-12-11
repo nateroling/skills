@@ -1,0 +1,13 @@
+{
+  "name": "nate",
+  "owner": { "name": "Nate" },
+  "description": "Nate's personal Claude Code skills.",
+  "plugins": [
+    {
+      "name": "nate",
+      "source": "./plugins/nate",
+      "description": "Nate's personal skills: bubbles (code maps), proportional-doc-entries.",
+      "version": "0.1.0"
+    }
+  ]
+}
