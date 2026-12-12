@@ -1,7 +1,7 @@
 {
   "name": "nate",
-  "version": "0.1.0",
-  "description": "Nate's personal skills: bubbles (code maps), proportional-doc-entries.",
+  "version": "0.2.0",
+  "description": "Nate's personal skills: bubbles (code maps), proportional-doc-entries, phonebook (phone-sized PDF explainers).",
   "author": { "name": "Nate" },
   "homepage": "https://github.com/nateroling/skills",
   "repository": "https://github.com/nateroling/skills"

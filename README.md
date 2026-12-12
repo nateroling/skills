@@ -20,6 +20,8 @@ auto-update for the marketplace in `/plugin`.
   overlays, such as the files a pull request changes. Needs Node 22.18+ and git.
 - `proportional-doc-entries`: keeps a new entry in a rules doc, runbook, FAQ or CLAUDE.md the same size and
   shape as its neighbours.
+- `phonebook`: writes a phonebook, a standalone, shareable 15–30 page PDF on one topic, laid out
+  (90 × 160 mm) to be read once on a phone. Needs Python with ReportLab and poppler-utils (`pdftoppm`).
 
 ## Adding a skill
 

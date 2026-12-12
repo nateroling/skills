@@ -6,8 +6,8 @@
     {
       "name": "nate",
       "source": "./plugins/nate",
-      "description": "Nate's personal skills: bubbles (code maps), proportional-doc-entries.",
-      "version": "0.1.0"
+      "description": "Nate's personal skills: bubbles (code maps), proportional-doc-entries, phonebook (phone-sized PDF explainers).",
+      "version": "0.2.0"
     }
   ]
 }
